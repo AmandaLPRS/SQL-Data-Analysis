@@ -27,7 +27,7 @@ INSERT INTO vendas (id_cliente, data_venda, valor_total) VALUES
 (4, '2026-02-15', 3500.00),
 (5, '2026-03-02', 500.00),
 (1, '2026-03-10', 900.00),
-(6, '2026-03-15', 1580.00);
+(6, '2026-03-15', 1430.00);
 
 -- Inserindo itens das vendas
 INSERT INTO itens_venda
